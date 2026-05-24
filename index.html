@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPK Pinjaman AHP - Presisi Tinggi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Sistem SPK Pinjaman (AHP)</h1>
+        <p>Akurasi Tinggi & Dynamic Alternatif</p>
+    </div>
+
+    <form id="spkForm">
+        <div id="alternatives-container">
+            </div>
+
+        <div class="action-buttons">
+            <button type="button" class="btn btn-add" onclick="addAlternative()">+ Tambah Alternatif</button>
+            <button type="submit" class="btn btn-submit">Hitung Semua & Ranking</button>
+        </div>
+    </form>
+
+    <div class="result-section" id="resultSection">
+        <h2>Hasil Analisis Kelayakan Nasabah</h2>
+        <table id="resultTable">
+            <thead>
+                <tr>
+                    <th>Peringkat</th>
+                    <th>Nama Alternatif</th>
+                    <th>Skor Matematis</th>
+                    <th>Persentase</th>
+                    <th>Keputusan Akhir</th>
+                </tr>
+            </thead>
+            <tbody id="resultBody">
+                </tbody>
+        </table>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
